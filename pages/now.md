@@ -26,19 +26,16 @@ It was last updated {{ page.date | date: "%B %d, %Y", "America/New_York" }}.
 - James Joyce, *Finnegans Wake*
 - Thomas Pynchon, *Gravity's Rainbow*
 
-<!-- - Gretchen Felker-Martin, *Black Flame* -->
-<!-- - Tamsyn Muir, *Gideon the Ninth* -->
-<!-- - Hailey Piper, *She's Not Herself Tonight* -->
-<!-- - John Wiswell, *Someone You Can Build a Nest In* -->
-
 ### Read This Year
 
-- Jessica Alexander, *Agnes, We're Not Murderers!* (10/10)
-- Virginia Feito, *Victorian Psycho* (7/10)
-- Sarah Gailey, *Spread Me* (8.5/10)
-- Jeff VanderMeer, *Annihilation* (10/10)
-- Hailey Piper, *A Game in Yellow* (9/10)
-- qntm, *There Is No Antimemetics Division* (9/10)
+- Jessica Alexander, *Agnes, We're Not Murderers!*
+- Virginia Feito, *Victorian Psycho*
+- Sarah Gailey, *Spread Me*
+- Hailey Piper, *A Game in Yellow*
+- qntm, *There Is No Antimemetics Division*
+- William Shakespeare, *Macbeth*
+- Jeff VanderMeer, *Annihilation*
+- John Wiswell, *Someone You Can Build a Nest In*
 
 </article>
 

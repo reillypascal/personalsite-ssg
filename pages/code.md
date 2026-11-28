@@ -1,5 +1,5 @@
 ---
-title: Code
+title: Reilly Spitzfaden, Composer | Code
 description: My code, including sound design tools, VST/AU plugin programming, and web development
 layout: toclayout.liquid
 ---

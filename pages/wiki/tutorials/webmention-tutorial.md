@@ -34,7 +34,7 @@ Please feel free to use the table of contents to skip around — individual sect
 
 </aside>
 
-[Webmentions](https://indieweb.org/Webmention) are [great](https://amberwilson.co.uk/blog/grow-the-indieweb-with-webmentions/)! They're a way that personal websites can interact with each other — you can notify another site when you link to them, and receive notifications when someone links to you. I find them to allow for some of the nicer parts of social interaction on the web, but with much more agency and much less inflammatory or harmful material than something like Facebook or Instagram. However, then can also be a bit intimidating, especially for [non-developers](https://tracydurnell.com/2025/01/09/sanding-off-friction-from-indie-web-connection/).
+[Webmentions](https://indieweb.org/Webmention) are [great](https://amberwilson.co.uk/blog/grow-the-indieweb-with-webmentions/)! They're a way that personal websites can interact with each other — you can notify another site when you link to them, and receive notifications when someone links to you. I find them to allow for some of the nicer parts of social interaction on the web, but with much more agency and much less inflammatory or harmful material than something like Facebook or Instagram. However, they can also be a bit intimidating, especially for [non-developers](https://tracydurnell.com/2025/01/09/sanding-off-friction-from-indie-web-connection/).
 
 <!-- , so I'm writing this tutorial to share what I've learned. Since it's part of my [digital garden](/digital-garden), it will continue to grow and develop over time. -->
 
@@ -53,7 +53,7 @@ This even works with tools like Squarespace or WordPress! Beyond that, each sect
 Here are the tools we'll be using:
 
 - [Webmention.io](https://webmention.io/) — this is the only strictly necessary one. It's a service by [Aaron Parecki](https://aaronparecki.com/) to receive and transmit webmentions so you don't have to run your own server.
-    - The easiest way to log in to Webmention\.io does require a trusted third party account such as [GitHub](https://github.com/). You don't actually have to _do_ anything with your GitHub account though — as long as it exists and you can log in, you're good.
+    - The easiest way to log in to Webmention\.io does require a trusted third party account such as [GitHub](https://github.com/). You don't actually have to *do* anything with your GitHub account though — as long as it exists and you can log in, you're good.
 - [Eleventy](https://www.11ty.dev/) — the static site generator I use to build my site, although you can do the basics of this on any site setup.
 - [Netlify](https://www.netlify.com/) — the hosting service I use. I use their [build hooks](https://docs.netlify.com/configure-builds/build-hooks/) to instruct my site to rebuild nightly and pull in new mentions.
 - [Bridgy](https://brid.gy/) — if you share a post from your site on Mastodon/Bluesky/etc., this service can turn interactions with that post into webmentions that go to your site. You can then display these as comments on your blog.
@@ -339,7 +339,7 @@ I filter the mentions by the following rules:
 
 - The `wm-target` property is the URL for the page — i.e., the mention refers to this post
 - The `wm-source` property does not include “<https://brid.gy/>” or “<https://bsky.brid.gy/>” — i.e., the mention is from someone's blog, rather than being a Mastodon/Bluesky interaction bridged over with Ryan Barrett's [Bridgy](https://brid.gy/) service.
-    - The counterpart to this filter, `fediWebmentions` does the opposite, only allowing mentions that _are_ from those two URLs. This lets me show a separate counter of Fediverse/Bluesky interactions on the [POSSE](https://www.citationneeded.news/posse/)-ed copies.
+    - The counterpart to this filter, `fediWebmentions` does the opposite, only allowing mentions that *are* from those two URLs. This lets me show a separate counter of Fediverse/Bluesky interactions on the [POSSE](https://www.citationneeded.news/posse/)-ed copies.
 - I sort the mentions in reverse chronological order, using the “published” field which you can view in the raw JSON data at `https://webmention.io/api/mentions.jf2?token=<your-webmention-token>`.
 
 I then use the Liquid keyword `assign` to assign the results of the `webWebmentions` filter to the `web_mentions` variable, allowing me to access and further parse them in the Liquid template.
