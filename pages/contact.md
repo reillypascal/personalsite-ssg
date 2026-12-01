@@ -16,11 +16,12 @@ Matrix: [@reillypascal:cyberia.club](https://matrix.to/#/@reillypascal:cyberia.c
 
 Webmentions: [webmention.io](https://webmention.io/reillyspitzfaden.com/xmlrpc)
 
-<!-- Matrix: [@reillypascal:matrix.org](https://matrix.to/#/@reillypascal:matrix.org) -->
+{%- comment %} Matrix: [@reillypascal:matrix.org](https://matrix.to/#/@reillypascal:matrix.org) {%- endcomment %}
 
+{%- comment %} NOTE: /pages/success doesn't exist! {%- endcomment %}
 <form
     name="contact"
-    action="./pages/success.html"
+    action="/pages/success"
     method="POST"
     data-netlify="true"
 >

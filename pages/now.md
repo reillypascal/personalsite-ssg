@@ -22,13 +22,19 @@ It was last updated {{ page.date | date: "%B %d, %Y", "America/New_York" }}.
 ### Currently Reading
 
 - Violet Allen, *Plastic, Prism, Void*
-- Susanna Clarke, *Piranesi*
+- Gretchen Felker-Martin, *Black Flame*
 - James Joyce, *Finnegans Wake*
 - Thomas Pynchon, *Gravity's Rainbow*
+
+<!-- - Christine Brooke-Rose, *Thru* -->
+<!-- - Susanna Clarke, *Piranesi* -->
+<!-- - Gus Moreno, *This Thing Between Us* -->
+<!-- - Never Angeline North, *Sara or 'I lived my life as a cloud that followed overhead'*  -->
 
 ### Read This Year
 
 - Jessica Alexander, *Agnes, We're Not Murderers!*
+- Amal El-Mohtar and Max Gladstone, *This Is How You Lose the Time War*
 - Virginia Feito, *Victorian Psycho*
 - Sarah Gailey, *Spread Me*
 - Hailey Piper, *A Game in Yellow*
