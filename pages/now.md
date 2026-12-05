@@ -22,14 +22,14 @@ It was last updated {{ page.date | date: "%B %d, %Y", "America/New_York" }}.
 ### Currently Reading
 
 - Violet Allen, *Plastic, Prism, Void*
-- Gretchen Felker-Martin, *Black Flame*
 - James Joyce, *Finnegans Wake*
+- Never Angeline North, *Sara or 'I lived my life as a cloud that followed overhead'*
 - Thomas Pynchon, *Gravity's Rainbow*
 
 <!-- - Christine Brooke-Rose, *Thru* -->
 <!-- - Susanna Clarke, *Piranesi* -->
+<!-- - Gretchen Felker-Martin, *Black Flame* -->
 <!-- - Gus Moreno, *This Thing Between Us* -->
-<!-- - Never Angeline North, *Sara or 'I lived my life as a cloud that followed overhead'*  -->
 
 ### Read This Year
 
@@ -37,6 +37,7 @@ It was last updated {{ page.date | date: "%B %d, %Y", "America/New_York" }}.
 - Amal El-Mohtar and Max Gladstone, *This Is How You Lose the Time War*
 - Virginia Feito, *Victorian Psycho*
 - Sarah Gailey, *Spread Me*
+- Franz Kafka, *The Metamorphosis*
 - Hailey Piper, *A Game in Yellow*
 - qntm, *There Is No Antimemetics Division*
 - William Shakespeare, *Macbeth*
