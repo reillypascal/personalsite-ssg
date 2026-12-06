@@ -28,7 +28,6 @@ It was last updated {{ page.date | date: "%B %d, %Y", "America/New_York" }}.
 
 <!-- - Christine Brooke-Rose, *Thru* -->
 <!-- - Susanna Clarke, *Piranesi* -->
-<!-- - Gretchen Felker-Martin, *Black Flame* -->
 <!-- - Gus Moreno, *This Thing Between Us* -->
 
 ### Read This Year
@@ -36,6 +35,7 @@ It was last updated {{ page.date | date: "%B %d, %Y", "America/New_York" }}.
 - Jessica Alexander, *Agnes, We're Not Murderers!*
 - Amal El-Mohtar and Max Gladstone, *This Is How You Lose the Time War*
 - Virginia Feito, *Victorian Psycho*
+- Gretchen Felker-Martin, *Black Flame*
 - Sarah Gailey, *Spread Me*
 - Franz Kafka, *The Metamorphosis*
 - Hailey Piper, *A Game in Yellow*
