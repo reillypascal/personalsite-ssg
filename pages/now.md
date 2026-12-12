@@ -21,18 +21,19 @@ It was last updated {{ page.date | date: "%B %d, %Y", "America/New_York" }}.
 
 ### Currently Reading
 
-- Violet Allen, *Plastic, Prism, Void*
 - James Joyce, *Finnegans Wake*
-- Never Angeline North, *Sara or 'I lived my life as a cloud that followed overhead'*
+- Tamsyn Muir, *Gideon the Ninth*
 - Thomas Pynchon, *Gravity's Rainbow*
 
 <!-- - Christine Brooke-Rose, *Thru* -->
 <!-- - Susanna Clarke, *Piranesi* -->
 <!-- - Gus Moreno, *This Thing Between Us* -->
+<!-- - Never Angeline Nørth, *Sara or 'I lived my life as a cloud that followed overhead'* -->
 
 ### Read This Year
 
 - Jessica Alexander, *Agnes, We're Not Murderers!*
+- Violet Allen, *Plastic, Prism, Void*
 - Amal El-Mohtar and Max Gladstone, *This Is How You Lose the Time War*
 - Virginia Feito, *Victorian Psycho*
 - Gretchen Felker-Martin, *Black Flame*
