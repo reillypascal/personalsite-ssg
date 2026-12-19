@@ -17,33 +17,24 @@ It was last updated {{ page.date | date: "%B %d, %Y", "America/New_York" }}.
 </section>
 
 <article>
-<h2 class="sectionHeader">Reading</h2>
+<h2 class="sectionHeader">Read This Year</h2>
 
-### Currently Reading
+Books are listed alphabetically by author's last name. Those with a star (⭑) are ones I can recommend particularly highly:
 
-- James Joyce, *Finnegans Wake*
-- Tamsyn Muir, *Gideon the Ninth*
-- Thomas Pynchon, *Gravity's Rainbow*
-
-<!-- - Christine Brooke-Rose, *Thru* -->
-<!-- - Susanna Clarke, *Piranesi* -->
-<!-- - Gus Moreno, *This Thing Between Us* -->
-<!-- - Never Angeline Nørth, *Sara or 'I lived my life as a cloud that followed overhead'* -->
-
-### Read This Year
-
-- Jessica Alexander, *Agnes, We're Not Murderers!*
-- Violet Allen, *Plastic, Prism, Void*
+- Jessica Alexander, *Agnes, We're Not Murderers!* (⭑)
+- Violet Allen, *Plastic, Prism, Void* (⭑)
 - Amal El-Mohtar and Max Gladstone, *This Is How You Lose the Time War*
 - Virginia Feito, *Victorian Psycho*
 - Gretchen Felker-Martin, *Black Flame*
 - Sarah Gailey, *Spread Me*
 - Franz Kafka, *The Metamorphosis*
-- Hailey Piper, *A Game in Yellow*
-- qntm, *There Is No Antimemetics Division*
 - William Shakespeare, *Macbeth*
 - Jeff VanderMeer, *Annihilation*
 - John Wiswell, *Someone You Can Build a Nest In*
+
+<!-- - Gus Moreno, *This Thing Between Us* -->
+<!-- - Hailey Piper, *A Game in Yellow* -->
+<!-- - qntm, *There Is No Antimemetics Division* -->
 
 </article>
 

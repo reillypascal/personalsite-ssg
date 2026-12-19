@@ -30,7 +30,7 @@ export default async function (eleventyConfig) {
 
 	// preprocessors
 	// https://www.11ty.dev/docs/config-preprocessors/#example-drafts
-	eleventyConfig.addPreprocessor("drafts", "*", (data, content) => {
+	eleventyConfig.addPreprocessor("drafts", "*", (data, _content) => {
 		if (data.draft && process.env.ELEVENTY_RUN_MODE === "build") {
 			return false;
 		}
@@ -40,14 +40,14 @@ export default async function (eleventyConfig) {
 	// https://github.com/11ty/eleventy/issues/637
 	eleventyConfig.addFilter("categoryValue", (collection, category, value) => {
 		if (!category) return collection;
-		const filtered = collection.filter((item) => item.data[category] == value);
+		const filtered = collection.filter((item) => item.data[category] === value);
 		return filtered;
 	});
 
 	// https://11ty.rocks/eleventyjs/content/#excerpt-filter
 	eleventyConfig.addFilter("excerpt", (post) => {
 		const content = post.replace(/(<([^>]+)>)/gi, "");
-		return content.substr(0, content.lastIndexOf(" ", 200)) + "…";
+		return `${content.substr(0, content.lastIndexOf(" ", 200))} …`;
 	});
 
 	eleventyConfig.addFilter("sanitizeHTML", (html) => {
@@ -55,33 +55,33 @@ export default async function (eleventyConfig) {
 			// adds on to full available list
 			allowedTags: sanitizeHTML.defaults.allowedTags.concat([
 				"audio",
+				"details",
 				"img",
 				"source",
-				"details",
 				"summary",
 				// MathML
-				"math",
-				"semantics",
 				"annotation",
-				"mrow",
-				"mtable",
-				"mtr",
-				"mtd",
+				"math",
 				"mfrac",
-				"msqrt",
-				"msup",
-				"msub",
 				"mi",
 				"mn",
 				"mo",
+				"mrow",
+				"msqrt",
+				"msub",
+				"msup",
+				"mtable",
+				"mtd",
+				"mtr",
+				"semantics",
 				// MathJax
-				"mjx-container",
 				"mjx-assistive-mml",
-				"mjx-math",
+				"mjx-c",
+				"mjx-container",
 				"mjx-eqn",
+				"mjx-math",
 				"mjx-mi",
 				"mjx-mo",
-				"mjx-c",
 				"mjx-msub",
 				"mjx-msup",
 				"mjx-script",
@@ -101,7 +101,7 @@ export default async function (eleventyConfig) {
 	});
 
 	// was webmentionsByUrl
-	eleventyConfig.addFilter("fediWebmentions", function (webmentions, url) {
+	eleventyConfig.addFilter("fediWebmentions", (webmentions, url) => {
 		const allowedTypes = {
 			likes: ["like-of"],
 			reposts: ["repost-of"],
@@ -112,10 +112,10 @@ export default async function (eleventyConfig) {
 			// .filter((mention) => mention["wm-target"] == url)
 			.filter((mention) => {
 				if (mention["wm-target"]) {
-					let cleanedUrl = new URL(mention["wm-target"]);
+					const cleanedUrl = new URL(mention["wm-target"]);
 					cleanedUrl.search = "";
 					cleanedUrl.hash = "";
-					return cleanedUrl.href == url;
+					return cleanedUrl.href === url;
 				} else {
 					return false;
 				}
@@ -145,16 +145,18 @@ export default async function (eleventyConfig) {
 			)
 			.filter((comment) => {
 				const { author, published, content } = comment;
-				return author && author.name && published && content;
+				// optional chain for author && author.name
+				return author?.name && published && content;
 			});
 
 		const data = { comments, reposts, likes };
 		return data;
 	});
 
-	eleventyConfig.addFilter("webWebmentions", function (webmentions, url) {
+	eleventyConfig.addFilter("webWebmentions", (webmentions, url) => {
 		const sanitize = (entry) => {
-			if (entry.content && entry.content.html) {
+			// optional chain for entry.content && entry.content.html
+			if (entry.content?.html) {
 				entry.content.html = sanitizeHTML(entry.content.html, {
 					allowedTags: ["b", "i", "em", "strong", "a"],
 					allowedAttributes: {},
@@ -167,10 +169,10 @@ export default async function (eleventyConfig) {
 			// .filter((mention) => mention["wm-target"] == url)
 			.filter((mention) => {
 				if (mention["wm-target"]) {
-					let cleanedUrl = new URL(mention["wm-target"]);
+					const cleanedUrl = new URL(mention["wm-target"]);
 					cleanedUrl.search = "";
 					cleanedUrl.hash = "";
-					return cleanedUrl.href == url;
+					return cleanedUrl.href === url;
 				} else {
 					return false;
 				}
@@ -187,7 +189,7 @@ export default async function (eleventyConfig) {
 
 	eleventyConfig.addFilter("pageComments", (comments, url) => {
 		const pageComments = comments
-			.filter((comment) => comment.postURL == url)
+			.filter((comment) => comment.postURL === url)
 			.filter((comment) => comment.show);
 
 		return pageComments;
@@ -236,7 +238,7 @@ export default async function (eleventyConfig) {
 	eleventyConfig.addPlugin(feedPlugin);
 
 	// plugins: markdown-it
-	let options = {
+	const options = {
 		html: true,
 		breaks: true,
 		linkify: false,
@@ -244,7 +246,7 @@ export default async function (eleventyConfig) {
 
 	const mathjaxInstance = createMathjaxInstance({ output: "chtml" });
 
-	let markdownLib = markdownIt(options)
+	const markdownLib = markdownIt(options)
 		.use(markdownItAnchor, { tabIndex: false })
 		.use(markdownItAttrs)
 		.use(markdownItFootnote)
@@ -272,7 +274,7 @@ export default async function (eleventyConfig) {
 		ignoredHeadings: ["[data-toc-exclude]"], // headings to ignore (list of selectors)
 		ignoredElements: [], // elements (within the headings) to ignore when generating the TOC (list of selectors)
 		ul: true, // whether to a use a `ul` or `ol`
-		wrapper: function (toc) {
+		wrapper: (toc) => {
 			// wrapper around the generated TOC
 			return `<nav class="table-of-contents">
         <details>
@@ -288,7 +290,7 @@ export default async function (eleventyConfig) {
 	eleventyConfig.addCollection("allTags", (collection) => {
 		const allCollections = collection.getAll();
 		// Set() — ES6 feature with only one occurrence of each item
-		let tagSet = new Set();
+		const tagSet = new Set();
 		allCollections.forEach((temp) => {
 			if ("tags" in temp.data) {
 				for (const tag of temp.data.tags) {
@@ -300,7 +302,7 @@ export default async function (eleventyConfig) {
 	});
 
 	// all posts — so I don't need to exclude other pages from collections.all
-	eleventyConfig.addCollection("feedGlobal", function (collectionApi) {
+	eleventyConfig.addCollection("feedGlobal", (collectionApi) => {
 		const posts = collectionApi.getFilteredByTag("post");
 		const notes = collectionApi.getFilteredByTag("note");
 		const interactions = collectionApi.getFilteredByTag("interaction");
@@ -309,24 +311,24 @@ export default async function (eleventyConfig) {
 			.concat(notes)
 			.concat(interactions)
 			.concat(rssonly)
-			.sort(function (a, b) {
+			.sort((a, b) => {
 				return a.date - b.date;
 			});
 	});
 
-	eleventyConfig.addCollection("wikiFavorites", function (collectionApi) {
+	eleventyConfig.addCollection("wikiFavorites", (collectionApi) => {
 		return collectionApi.getFilteredByTags("favorites", "wiki");
 	});
 
-	eleventyConfig.addCollection("wikiNotebook", function (collectionApi) {
+	eleventyConfig.addCollection("wikiNotebook", (collectionApi) => {
 		return collectionApi.getFilteredByTags("notebook", "wiki");
 	});
 
-	eleventyConfig.addCollection("wikiReading", function (collectionApi) {
+	eleventyConfig.addCollection("wikiReading", (collectionApi) => {
 		return collectionApi.getFilteredByTags("reading", "wiki");
 	});
 
-	eleventyConfig.addCollection("wikiTutorials", function (collectionApi) {
+	eleventyConfig.addCollection("wikiTutorials", (collectionApi) => {
 		return collectionApi.getFilteredByTags("tutorial", "wiki");
 	});
 

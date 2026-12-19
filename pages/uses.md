@@ -45,9 +45,9 @@ tags:
 ### Developer
 
 - Alacritty (terminal emulator)
-- apparix (terminal bookmarks)
 - fzf (terminal fuzzy finder)
 - lf (terminal file manager)
+- llvm/lldb (compiler, debugger, and other developer tools)
 - Neovim (my [dotfiles](https://codeberg.org/reillypascal/nvim))
     - [algorave.nvim](https://codeberg.org/reillypascal/algorave.nvim) (Neovim REPL plugin I wrote — useful for Tidal Cycles, among other things)
     - nvim-lilypond-suite (Neovim tools for Lilypond)
@@ -55,6 +55,10 @@ tags:
     - scnvim (Neovim frontend for SuperCollider)
 - pluginval (validate and debug audio plugins)
 - tig (text-mode interface for git)
+- tmux (terminal multiplexer)
+- zsh (shell)
+
+<!-- - apparix (terminal bookmarks) -->
 
 ### Web
 
