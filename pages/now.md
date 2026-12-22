@@ -28,13 +28,12 @@ Books are listed alphabetically by author's last name. Those with a star (⭑) a
 - Gretchen Felker-Martin, *Black Flame*
 - Sarah Gailey, *Spread Me*
 - Franz Kafka, *The Metamorphosis*
+- Gus Moreno, *This Thing Between Us*
 - William Shakespeare, *Macbeth*
 - Jeff VanderMeer, *Annihilation*
 - John Wiswell, *Someone You Can Build a Nest In*
 
-<!-- - Gus Moreno, *This Thing Between Us* -->
-<!-- - Hailey Piper, *A Game in Yellow* -->
-<!-- - qntm, *There Is No Antimemetics Division* -->
+<!-- - Never Angeline Nørth, *Sara or 'I lived my life as a cloud that followed overhead'* -->
 
 </article>
 
