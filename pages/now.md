@@ -29,11 +29,12 @@ Books are listed alphabetically by author's last name. Those with a star (⭑) a
 - Sarah Gailey, *Spread Me*
 - Franz Kafka, *The Metamorphosis*
 - Gus Moreno, *This Thing Between Us*
+- Never Angeline Nørth, *Sara or 'I lived my life as a cloud that followed overhead'* (⭑)
 - William Shakespeare, *Macbeth*
 - Jeff VanderMeer, *Annihilation*
 - John Wiswell, *Someone You Can Build a Nest In*
 
-<!-- - Never Angeline Nørth, *Sara or 'I lived my life as a cloud that followed overhead'* -->
+<!-- - Susanna Clark, *Piranesi* -->
 
 </article>
 
