@@ -23,6 +23,7 @@ Books are listed alphabetically by author's last name. Those with a star (⭑) a
 
 - Jessica Alexander, *Agnes, We're Not Murderers!* (⭑)
 - Violet Allen, *Plastic, Prism, Void* (⭑)
+- Susanna Clark, *Piranesi*
 - Amal El-Mohtar and Max Gladstone, *This Is How You Lose the Time War*
 - Virginia Feito, *Victorian Psycho*
 - Gretchen Felker-Martin, *Black Flame*
@@ -34,16 +35,14 @@ Books are listed alphabetically by author's last name. Those with a star (⭑) a
 - Jeff VanderMeer, *Annihilation*
 - John Wiswell, *Someone You Can Build a Nest In*
 
-<!-- - Susanna Clark, *Piranesi* -->
-
 </article>
 
 <article>
 <h2 class="sectionHeader">Current Activities</h2>
 
-I've continued to update my [data2audio](/code/#data2audio) Rust CLI tool for converting any file into audio. The tool has made it *much* easier to dig through my computer's drive for files that will create interesting sounds, and this has in turn made my current composition project easier.
+There's a bookstore right at the end of my street that also hosts community events, and I've started going to their “weird books” book club and their collage nights. It's been a nice addition to my library TTRPG group in terms of helping me find more in-person things to do.
 
-I've slowly started to get back into reading fiction, and looking over the past year or so, I realized I actually read a fair amount. There's a bookstore right at the end of my street that also hosts community events, and I've started going to their &ldquo;weird books club&rdquo; as well. It's also been helping to accept that I like to be in the middle of a long list of books at any given time, and to freely jump between them.
+I've also continued to update my [data2audio](/code/#data2audio) Rust CLI tool for converting any file into audio. The tool has made it *much* easier to dig through my computer's drive for files that will create interesting sounds, and this has in turn made my current composition project easier.
 
 </article>
 
