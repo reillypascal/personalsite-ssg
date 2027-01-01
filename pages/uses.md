@@ -84,7 +84,6 @@ tags:
 - Capy Reader (Android RSS reader)
 - LibreOffice (FOSS office suite)
 - NetNewsWire (macOS RSS reader; also available for iOS)
-- Readest (cross-platform e-book reader)
 - Zotero (reference manager)
 
 ### Files
@@ -97,9 +96,11 @@ tags:
 ### Utilities
 
 - Aegis (2fa)
-- Calendula (Android calendar)
+- CoMaps (maps, using OpenStreetMap data)
+- Fossify Calendar (Android calendar)
 - DAVx<sup>5</sup>, ICSx<sup>5</sup> (system calendar managers for Android)
 - Droid-ify (F-Droid FOSS app store client)
+- GeoShare (convert proprietary map links)
 - Heliboard (Android keyboard)
 - KeePassDX (Android password manager)
 - KeePassXC (Desktop password manager)
@@ -143,7 +144,6 @@ tags:
 
 ### Notebooks, Misc
 
-- GLP Creations, “The Author” (Tomoe River paper, 68gsm, dot grid)
 - GoodInkPressions Tomoe River Notebook (68gsm, dot grid)
 - Galen Leather Zippered Pen Case
-- Hobonichi Techo Cousin (planner, Tomoe River 52gsm paper)
+- Galen Leather Refillable Wrap Journal/Planner Cover
