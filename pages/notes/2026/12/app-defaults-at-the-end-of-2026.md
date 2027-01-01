@@ -7,7 +7,6 @@ tags:
   - note
   - tech
   - uses
-draft: true
 ---
 
 Last year I [wrote about the default programs I use](/notes/2026/01/app-defaults-2025/), in response to [Robb Knight's post about the same topic](https://rknight.me/blog/app-defaults-2026/), and this year I thought I'd do an update. I didn't change too much, but there are a few things of note.
