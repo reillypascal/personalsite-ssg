@@ -1,6 +1,8 @@
 ---
 title: "App Defaults at the End of 2026"
-fedi_url: 
+fedi_url:
+  - https://hachyderm.io/@reillypascal/117887953004398556
+  - https://bsky.app/profile/reillypascal.bsky.social/post/3n62sn5z5vc2n
 date: 2027-01-01T13:08:45-0500
 location: Rochester, New York
 tags:
