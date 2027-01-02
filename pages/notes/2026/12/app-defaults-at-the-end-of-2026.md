@@ -25,7 +25,7 @@ For the rest of the list, I am aware that many of these allow LLM contributions,
 
 - Adblocker: uBlockOrigin
 - Browser: Firefox, FFUpdater to keep vanilla Firefox for Android updated without the Play Store
-- Calendar: Fossify Calendar, DAVx<sup>5</sup> (mobile), Thunderbird (desktop)
+- Calendar: Fossify Calendar, DAVx<sup>5</sup>/ICSx<sup>5</sup> (mobile), Thunderbird (desktop)
 - Chat: Signal, Sable (Matrix client)
 - Cloud file storage, calendar/contacts sync, email: Mailbox.org
 - Contacts: GrapheneOS Contacts app
